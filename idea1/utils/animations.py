@@ -54,6 +54,9 @@ def welcome(screen):
         Stars(screen, 200)
     ]
     screen.play([Scene(effects , 200)])
+    while True:
+        time.sleep(5)
+        screen.clear()
 
 # Test
 Screen.wrapper(welcome)
